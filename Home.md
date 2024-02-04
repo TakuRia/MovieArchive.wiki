@@ -1,0 +1,6 @@
+
+![tq1](https://github.com/TakuRia/MovieArchive/assets/151442384/694550de-5829-4b2f-9cc0-d690d0f0418d)
+
+
+
+![tq2](https://github.com/TakuRia/MovieArchive/assets/151442384/ada0ee78-a76a-41dc-a56e-6e5f45ac1c36)
