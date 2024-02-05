@@ -4,3 +4,8 @@
 
 
 ![tq2](https://github.com/TakuRia/MovieArchive/assets/151442384/ada0ee78-a76a-41dc-a56e-6e5f45ac1c36)
+
+
+
+![qt2](https://github.com/TakuRia/MovieArchive/blob/master/qt2.gif)
+
