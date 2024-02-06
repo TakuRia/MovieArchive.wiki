@@ -9,3 +9,6 @@
 ![qfrntjpn_202308_i360 60p](https://github.com/TakuRia/MovieArchive/assets/151442384/41dc8ebd-211a-4faa-a04e-a64342d90c6f)
 
 ![qfrntusa_201908_i200 60p](https://github.com/TakuRia/MovieArchive/assets/151442384/aad9925f-3edf-47d3-bb07-84550ac7430d)
+
+
+![ww asia 202308 60p](https://github.com/TakuRia/MovieArchive/assets/151442384/7c4ed2c9-93f8-492c-8ba2-3f46e524e41a)
